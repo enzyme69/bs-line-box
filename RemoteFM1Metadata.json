@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Quixotic7/RemoteFM1FW/main/docs/RemoteFM1Metadata.schema.json",
+  "card": {
+    "category": "Synth",
+    "image": "assets/remotefm1-card.png",
+    "tag": "Random lines become melody + synth",
+    "what": "A Gakken-inspired electronic box: keys draw random coloured lines and the drawing is the music. The amber line is the melody, the cyan line is the waveform, colour-coded bubbles twinkle when popped, alphabet keys make savable wave sounds, a 4x4 grid locks to the line, and typed letters spell words you can save and play. Edit nodes live, randomize melody/timbre/bubbles separately, or let the algorithm grow the line while the synth drifts. SPLIT output separates drums (left) from clean synth (right) for Koala sampling."
+  },
+  "labels": {
+    "buttons": {
+      "ARP": "BUBBLE",
+      "EDIT": "KNOBS",
+      "ENV": "WORD",
+      "FX": "REROLL",
+      "GLO": "OUT",
+      "HOME": "RESET",
+      "LFO": "GROW",
+      "OCT+": "OCT+",
+      "OCT-": "OCT-",
+      "PLAY": "PLAY",
+      "REC": "TAP",
+      "SAVE": "SAVE",
+      "SEL": "SWITCH",
+      "SEQ": "RECALL"
+    },
+    "knobs": {
+      "ALGO": "ALGO",
+      "PRESETS": "PRESET",
+      "SELECT": "TEMPO"
+    }
+  },
+  "schema": 1,
+  "skin": {
+    "theme": {
+      "bezel": "#0E241A",
+      "body": "#123B2A",
+      "key": "#E8E2D0",
+      "knob": "#FFB340",
+      "led": "#FF5FA2"
+    }
+  },
+  "target": "v0.4"
+}
